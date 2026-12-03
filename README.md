@@ -5,8 +5,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pharouqy" alt="pharouqy" /></a> </p>
 
-<p align="left"> <a href="https://twitter.com/pharoukyou" target="blank"><img src="https://img.shields.io/twitter/follow/pharoukyou?logo=twitter&style=for-the-badge" alt="pharoukyou" /></a> </p>
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://codepen.io/pharouqy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="pharouqy" height="30" width="40" /></a>
